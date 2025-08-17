@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Eichkamp Groceries</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Eichkamp Groceries</h1>
+    <p>Local orders for Eichkamp residents (delivery in 14055 or pickup).</p>
+  </header>
+
+  <main>
+    <section id="products-section">
+      <h2>Products</h2>
+      <div id="products"></div>
+    </section>
+
+    <section id="cart-section">
+      <h2>Your Cart</h2>
+      <div id="cart"></div>
+      <div id="cart-total"></div>
+    </section>
+
+    <section id="checkout-section">
+      <h2>Checkout</h2>
+      <form id="checkout-form">
+        <div class="row">
+          <label>Name*</label>
+          <input required name="name" />
+        </div>
+        <div class="row">
+          <label>Email</label>
+          <input type="email" name="email" placeholder="optional"/>
+        </div>
+        <div class="row">
+          <label>Phone</label>
+          <input name="phone" placeholder="optional"/>
+        </div>
+        <div class="row">
+          <label>Street & House No.*</label>
+          <input required name="street" placeholder="e.g., Eichkampstr. 10" />
+        </div>
+        <div class="row">
+          <label>ZIP*</label>
+          <input required name="zip" placeholder="14055" />
+        </div>
+        <div class="row">
+          <label>Delivery Option</label>
+          <select name="deliveryOption">
+            <option value="delivery">Delivery (14055 only)</option>
+            <option value="pickup">Pickup</option>
+          </select>
+        </div>
+        <div class="row">
+          <label>Payment</label>
+          <select name="payment">
+            <option value="cash">Cash on delivery/pickup</option>
+            <option value="bank">Bank transfer (you'll be contacted)</option>
+          </select>
+        </div>
+        <div class="row">
+          <label>Notes</label>
+          <textarea name="notes" placeholder="Preferred delivery time, etc."></textarea>
+        </div>
+        <button type="submit">Place Order</button>
+        <p class="hint">By ordering you agree that we store your data to fulfill the order. We don't share it. (GDPR-friendly)</p>
+        <div id="result"></div>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <small>© <span id="year"></span> Eichkamp Groceries — Built for the neighborhood.</small>
+  </footer>
+
+  <script src="app.js" type="module"></script>
+</body>
+</html>
